@@ -3,7 +3,7 @@ Keywords: lichenmoss, English, 地衣類, 蘚苔類, homepage
 Copyright: (C) 2020 Hiromitsu Nakajima
 ---
 
-# 英語版ホームページを追加しました
+# 英語版ホームページを追加
 
 地衣類・蘚苔類に関する情報や研究成果を海外の方々にも紹介するため、
 「白と緑のミクロの森」の英語版ホームページを追加しました。
