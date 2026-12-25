@@ -18,4 +18,4 @@ shell script development by Ryuichi Ueda and Daichi Goto
 The website also uses the Bootstrap Jumbotron template.
 
 Comments and questions are welcome by email:
-[office@lichenmoss.net](mailto:office@lichenmoss.net).
+[office@lichenmoss.net](mailto:office@lichenmoss.net)
